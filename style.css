@@ -1,0 +1,299 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #3f3f3fe5;
+}
+
+.header {
+    background: #1f1e1e;
+    color: rgba(255, 255, 255, 0.815);
+    padding: 0.5rem 1rem;
+    text-align: left;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    font-size: 10px;
+    z-index: 1000;
+}
+
+/* Container principal */
+.containerPrincipal {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 80px;
+    margin-top: 70px;
+    padding: 0 20px;
+}
+
+.ladoEsquerdo {
+    display: flex;
+    flex-direction: column;
+}
+
+.ladoDireito {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    margin-top: 150px; /* Alinha verticalmente com o centro da imagem */
+}
+
+.fotoJogo {
+    width: 500px;
+    height: 500px;
+    background-image: url("Imagens/image.png");
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.textoDoJogo {
+    color: white;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 50px;
+    text-align: center;
+}
+
+.retanguloMenu {
+    width: 500px;
+    height: 50px;
+    background: #2a2a2a;
+    margin-top: 10px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border-radius: 5px;
+}
+
+.retanguloMenu a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+    padding: 8px 20px;
+    transition: background 0.3s;
+}
+
+.retanguloMenu a:hover {
+    background: #3a3a3a;
+    border-radius: 5px;
+}
+
+/* Descrição abaixo do retângulo */
+.descricao {
+    width: 500px;
+    background: #2a2a2a;
+    margin-top: 15px;
+    padding: 25px;
+    border-radius: 5px;
+    color: white;
+    line-height: 1.8;
+}
+
+.descricao h2 {
+    font-size: 24px;
+    margin-bottom: 15px;
+    color: #0442ec;
+}
+
+.descricao p {
+    margin-bottom: 15px;
+    font-size: 15px;
+}
+
+.descricao ul {
+    list-style: none;
+    margin: 20px 0;
+    padding: 0;
+}
+
+.descricao ul li {
+    margin-bottom: 10px;
+    font-size: 15px;
+    padding-left: 5px;
+}
+
+.descricao .destaque {
+    font-weight: bold;
+    margin-top: 20px;
+    font-size: 16px;
+    color: #0442ec;
+}
+
+.botaoDoPlay {
+    width: 200px;
+    height: 50px;
+    background-color: #0442ec;
+    border-radius: 8px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: bold;
+    font-size: 18px;
+    transition: background 0.3s;
+}
+
+.botaoDoPlay:hover {
+    background-color: #0336c7;
+}
+
+/* TABLET (768px - 1024px) */
+@media screen and (max-width: 1024px) {
+    .containerPrincipal {
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+    }
+
+    .ladoDireito {
+        margin-top: 0;
+    }
+
+    .ladoEsquerdo {
+        align-items: center;
+    }
+
+    .fotoJogo {
+        width: 400px;
+        height: 400px;
+    }
+
+    .retanguloMenu {
+        width: 400px;
+    }
+
+    .retanguloMenu a {
+        font-size: 15px;
+        padding: 6px 15px;
+    }
+
+    .descricao {
+        width: 400px;
+        padding: 20px;
+    }
+
+    .descricao h2 {
+        font-size: 22px;
+    }
+
+    .descricao p,
+    .descricao ul li {
+        font-size: 14px;
+    }
+
+    .textoDoJogo {
+        font-size: 36px;
+    }
+}
+
+/* CELULAR (até 768px) */
+@media screen and (max-width: 768px) {
+    .containerPrincipal {
+        margin-top: 60px;
+    }
+
+    .ladoDireito {
+        margin-top: 0;
+    }
+
+    .fotoJogo {
+        width: 90%;
+        max-width: 350px;
+        height: auto;
+        aspect-ratio: 1/1;
+    }
+
+    .retanguloMenu {
+        width: 90%;
+        max-width: 350px;
+        height: 45px;
+    }
+
+    .retanguloMenu a {
+        font-size: 14px;
+        padding: 6px 12px;
+    }
+
+    .descricao {
+        width: 90%;
+        max-width: 350px;
+        padding: 18px;
+    }
+
+    .descricao h2 {
+        font-size: 20px;
+    }
+
+    .descricao p,
+    .descricao ul li {
+        font-size: 13px;
+    }
+
+    .textoDoJogo {
+        font-size: 30px;
+    }
+
+    .botaoDoPlay {
+        width: 180px;
+        height: 45px;
+    }
+}
+
+/* CELULAR PEQUENO (até 480px) */
+@media screen and (max-width: 480px) {
+    .fotoJogo {
+        width: 85%;
+        max-width: 280px;
+    }
+
+    .retanguloMenu {
+        width: 85%;
+        max-width: 280px;
+        height: 40px;
+    }
+
+    .retanguloMenu a {
+        font-size: 12px;
+        padding: 5px 8px;
+    }
+
+    .descricao {
+        width: 85%;
+        max-width: 280px;
+        padding: 15px;
+    }
+
+    .descricao h2 {
+        font-size: 18px;
+    }
+
+    .descricao p,
+    .descricao ul li {
+        font-size: 12px;
+    }
+
+    .descricao .destaque {
+        font-size: 13px;
+    }
+
+    .textoDoJogo {
+        font-size: 26px;
+    }
+
+    .botaoDoPlay {
+        width: 160px;
+        height: 40px;
+        font-size: 16px;
+    }
+}
