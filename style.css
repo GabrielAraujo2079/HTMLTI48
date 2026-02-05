@@ -8,20 +8,79 @@ body {
     font-family: Arial, sans-serif;
     line-height: 1.6;
     color: #333;
-    background-color: #3f3f3fe5;
+    background-color: #161616e5;
 }
 
 .header {
     background: #1f1e1e;
     color: rgba(255, 255, 255, 0.815);
-    padding: 0.5rem 1rem;
-    text-align: left;
+    padding: 0.8rem 2rem;
     position: fixed;
     top: 0;
     left: 0;
     right: 0;
-    font-size: 10px;
     z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 48px;
+}
+
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.header h1 {
+    font-size: 22px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.header-menu {
+    display: flex;
+    gap: 25px;
+    align-items: center;
+}
+
+.header-menu a {
+    color: rgba(255, 255, 255, 0.815);
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.header-menu a:hover {
+    color: white;
+}
+
+.header-search {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #2a2a2a;
+    padding: 6px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.header-search span {
+    font-size: 18px;
+}
+
+.header-search input {
+    background: transparent;
+    border: none;
+    color: white;
+    outline: none;
+    font-size: 14px;
+    width: 150px;
+}
+
+.header-search input::placeholder {
+    color: rgba(255, 255, 255, 0.6);
 }
 
 /* Container principal */
@@ -30,7 +89,7 @@ body {
     justify-content: center;
     align-items: flex-start;
     gap: 80px;
-    margin-top: 70px;
+    margin-top: 100px;
     padding: 0 20px;
 }
 
@@ -44,7 +103,7 @@ body {
     flex-direction: column;
     align-items: center;
     gap: 30px;
-    margin-top: 150px; /* Alinha verticalmente com o centro da imagem */
+    margin-top: 150px;
 }
 
 .fotoJogo {
@@ -88,7 +147,6 @@ body {
     border-radius: 5px;
 }
 
-/* Descrição abaixo do retângulo */
 .descricao {
     width: 500px;
     background: #2a2a2a;
@@ -150,10 +208,36 @@ body {
 
 /* TABLET (768px - 1024px) */
 @media screen and (max-width: 1024px) {
+    .header {
+        padding: 0.8rem 1.5rem;
+        height: 48px;
+    }
+
+    .header h1 {
+        font-size: 20px;
+    }
+
+    .header-left {
+        gap: 20px;
+    }
+
+    .header-menu {
+        gap: 18px;
+    }
+
+    .header-menu a {
+        font-size: 15px;
+    }
+
+    .header-search input {
+        width: 120px;
+    }
+
     .containerPrincipal {
         flex-direction: column;
         align-items: center;
         gap: 30px;
+        margin-top: 90px;
     }
 
     .ladoDireito {
@@ -195,12 +279,44 @@ body {
     .textoDoJogo {
         font-size: 36px;
     }
+
+    .botaoDoPlay {
+        width: 190px;
+        height: 48px;
+    }
 }
 
 /* CELULAR (até 768px) */
 @media screen and (max-width: 768px) {
+    .header {
+        padding: 0.8rem 1rem;
+        height: 45px;
+    }
+
+    .header h1 {
+        font-size: 18px;
+    }
+
+    .header-left {
+        gap: 15px;
+    }
+
+    .header-menu {
+        display: none;
+    }
+
+    .header-search {
+        padding: 5px 12px;
+    }
+
+    .header-search input {
+        width: 100px;
+        font-size: 13px;
+    }
+
     .containerPrincipal {
-        margin-top: 60px;
+        margin-top: 75px;
+        gap: 25px;
     }
 
     .ladoDireito {
@@ -247,11 +363,29 @@ body {
     .botaoDoPlay {
         width: 180px;
         height: 45px;
+        font-size: 17px;
     }
 }
 
 /* CELULAR PEQUENO (até 480px) */
 @media screen and (max-width: 480px) {
+    .header {
+        padding: 0.6rem 0.8rem;
+        height: 42px;
+    }
+
+    .header h1 {
+        font-size: 16px;
+    }
+
+    .header-search {
+        display: none;
+    }
+
+    .containerPrincipal {
+        margin-top: 65px;
+    }
+
     .fotoJogo {
         width: 85%;
         max-width: 280px;
